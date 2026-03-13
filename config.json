@@ -1,0 +1,9 @@
+{
+  "jobs_per_day": 10,
+  "job_titles": ["Backend Engineer", "Python Developer"],
+  "location": "Remote",
+  "min_match_score": 70,
+  "phone": "",
+  "blacklist_companies": [],
+  "blacklist_keywords": ["unpaid", "internship", "commission only"]
+}

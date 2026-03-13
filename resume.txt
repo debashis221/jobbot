@@ -1,0 +1,32 @@
+John Doe
+john.doe@example.com | +1-555-000-0000 | linkedin.com/in/johndoe | github.com/johndoe
+
+SUMMARY
+Experienced Backend Engineer with 5+ years building scalable Python services, REST APIs,
+and data pipelines. Proficient with FastAPI, Django, PostgreSQL, Redis, and AWS.
+Strong interest in remote-first engineering roles.
+
+EXPERIENCE
+Senior Backend Engineer — Acme Corp (2021–Present)
+- Designed and maintained high-throughput REST APIs serving 10M+ requests/day using FastAPI
+- Migrated monolith to microservices, reducing p99 latency by 40%
+- Led a team of 4 engineers; drove adoption of code review standards and CI/CD pipelines
+
+Backend Engineer — Startup XYZ (2019–2021)
+- Built ETL pipelines in Python processing 50GB/day of event data
+- Integrated third-party payment APIs (Stripe, PayPal)
+- Improved test coverage from 30% to 85%
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Redis, Celery, Docker, Kubernetes,
+AWS (EC2, S3, Lambda, RDS), Git, CI/CD (GitHub Actions), REST APIs,
+SQLite, Pydantic, asyncio, pytest
+
+EDUCATION
+B.Sc. Computer Science — State University (2015–2019)
+
+SALARY EXPECTATION
+$120,000+ per year
+
+PREFERRED LOCATION
+Remote

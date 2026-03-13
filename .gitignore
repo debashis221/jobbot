@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.pyc
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets & local config
+.env
+
+# App runtime files
+job_bot.db
+.profile_cache.json
+.profile_cache.json.tmp
+
+# Tool caches
+.mypy_cache/
+.ruff_cache/
+.pyright/
+*.log

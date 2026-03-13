@@ -1,0 +1,35 @@
+[project]
+name = "job-bot"
+version = "0.1.0"
+description = "AI-powered job application bot using Agno + OpenRouter"
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=1.0",
+    "openai>=1.0",
+    "playwright>=1.40",
+    "beautifulsoup4>=4.12",
+    "linkedin-api>=2.0",
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "python-dotenv>=1.0",
+    "schedule>=1.2",
+    "tenacity>=8.2",
+    "lxml>=5.0",
+]
+
+[tool.uv]
+
+[dependency-groups]
+dev = ["ruff>=0.4", "pyright>=1.1"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pyright]
+pythonVersion = "3.11"
+typeCheckingMode = "basic"
